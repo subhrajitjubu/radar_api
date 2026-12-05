@@ -1,0 +1,11 @@
+[
+  {
+    "time": 1796428800,
+    "iso": "2026-12-05T00:00:00Z",
+    "path": "/v2/radar/fe31ee1b5faa",
+    "file": "20261205_0000.png",
+    "thumb": "20261205_0000_thumb.png",
+    "z": 3,
+    "host": "https://tilecache.rainviewer.com"
+  }
+]
