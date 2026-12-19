@@ -385,5 +385,14 @@
     "thumb": "20261219_0700_thumb.png",
     "z": 3,
     "host": "https://tilecache.rainviewer.com"
+  },
+  {
+    "time": 1797664200,
+    "iso": "2026-12-19T07:10:00Z",
+    "path": "/v2/radar/c5a651525bf1",
+    "file": "20261219_0710.png",
+    "thumb": "20261219_0710_thumb.png",
+    "z": 3,
+    "host": "https://tilecache.rainviewer.com"
   }
 ]
