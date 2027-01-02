@@ -7,5 +7,14 @@
     "thumb": "20270102_0250_thumb.png",
     "z": 3,
     "host": "https://tilecache.rainviewer.com"
+  },
+  {
+    "time": 1798884000,
+    "iso": "2027-01-02T10:00:00Z",
+    "path": "/v2/radar/0c67944f3295",
+    "file": "20270102_1000.png",
+    "thumb": "20270102_1000_thumb.png",
+    "z": 3,
+    "host": "https://tilecache.rainviewer.com"
   }
 ]
